@@ -43,11 +43,11 @@ public class MixinClientCommonNetworkHandler {
 						Minecraft.getInstance().player.inventoryMenu.getStateId() + 2
 				);
 			}
-		//# if MC_VERSION_NUMBER >= 260100
+		//# if MC_VERSION_NUMBER >= 12104
 		} else if (packet instanceof ServerboundPickItemFromBlockPacket
 				|| packet instanceof ServerboundPickItemFromEntityPacket) {
 			MWClientNetworking.setPlayerInventoryMenuAlreadyProcessedStateId(
-					Minecraft.getInstance().player.inventoryMenu.getStateId() + 1
+					Minecraft.getInstance().player.inventoryMenu.getStateId() + 2
 			);
 		//# end
 		}
