@@ -7,11 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.16.5] - 2026-12-05
+
+### Fixed
+
+- Fixed refilling on dropping items (#301), thanks to noip.
+- Fixed some issues where pick-block was triggering refills (#290, #300), thanks to noip.
+
 ## [1.16.4] - 2026-11-22
 
 ### Fixed
 
 - Daemonize the thread of the `InteractionManager` to prevent crashes when exiting the game (#292).
 
-[Unreleased]: https://github.com/Siphalor/mouse-wheelie/compare/1.16.4...HEAD
+[Unreleased]: https://github.com/Siphalor/mouse-wheelie/compare/1.16.5...HEAD
+[1.16.5]: https://github.com/Siphalor/mouse-wheelie/compare/1.16.4...1.16.5
 [1.16.4]: https://github.com/Siphalor/mouse-wheelie/compare/1.16.3...1.16.4
