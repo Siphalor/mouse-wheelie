@@ -36,6 +36,7 @@ import net.fabricmc.api.Environment;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.resources.sounds.SimpleSoundInstance;
+import net.minecraft.core.Holder;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.world.InteractionHand;
@@ -185,7 +186,15 @@ public class SlotRefiller {
 		//# else
 		//- Minecraft.getInstance().tell(() ->
 		//# end
-			Minecraft.getInstance().getSoundManager().play(SimpleSoundInstance.forUI(SoundEvents.ITEM_PICKUP, 0.2F, 1F))
+			Minecraft.getInstance().getSoundManager().play(SimpleSoundInstance.forUI(
+					//# if MC_VERSION_NUMBER >= 260400
+					Holder.direct(SoundEvents.ITEM_PICKUP),
+					//# else
+					//- SoundEvents.ITEM_PICKUP,
+					//# end
+					0.2F,
+					1F
+			))
 		);
 	}
 

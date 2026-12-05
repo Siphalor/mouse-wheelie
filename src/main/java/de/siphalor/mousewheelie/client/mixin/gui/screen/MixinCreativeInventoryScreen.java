@@ -130,7 +130,7 @@ public abstract class MixinCreativeInventoryScreen extends AbstractContainerScre
 						new InteractionManager.CallbackEvent(() -> {
 							slotClicked(
 									//# if MC_VERSION_NUMBER >= 260400
-									new SlotWidget(slot, minecraft, width, leftPos, topPos),
+									new SlotWidget(slot, minecraft, width, leftPos, topPos, null),
 									//# else
 									//- slot,
 									//# end

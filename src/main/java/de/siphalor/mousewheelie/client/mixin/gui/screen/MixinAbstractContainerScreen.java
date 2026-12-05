@@ -122,7 +122,7 @@ public abstract class MixinAbstractContainerScreen extends Screen implements ICo
 	private void slotClicked(Slot slot, int slotId, int button, ContainerInput slotAction) {
 		// This is pretty silly, but it's the easiest escape hatch to mimic a SlotWidget,
 		// considering everything else is based on slots
-		slotClicked(new SlotWidget(slot, minecraft, width, leftPos, topPos), slotId, button, slotAction);
+		slotClicked(new SlotWidget(slot, minecraft, width, leftPos, topPos, null), slotId, button, slotAction);
 	}
 	//# end
 	@Shadow
