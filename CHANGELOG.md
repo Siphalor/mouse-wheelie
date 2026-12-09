@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Fix scrolling not considering partial line scrolls, leading to a lot of issues on Minecraft 26.3+.  
+  Scrolling will now accumulate until a full line (equivalent to 1 item) is reached.  
+  (Fixed by updating the embedded Amecs Mouse Inputs library.)
+
 ## [1.16.5] - 2026-12-05
 
 ### Fixed

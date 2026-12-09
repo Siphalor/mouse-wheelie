@@ -1,6 +1,6 @@
 [versions]
 amecs-key-mapping-descriptions = "1.0.3"
-amecs-mouse-inputs = "1.0.2"
+amecs-mouse-inputs = "2.0.0"
 amecs-priority-key-mappings = "1.0.1"
 coat = "1.1.3"
 fabric-api = "0.161.0+26.3"
