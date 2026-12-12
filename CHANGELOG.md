@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.16.7] - 2026-12-12
+
+### Fixed
+
+- Update the config UI library to fix various issues:
+  - Fix crash on Minecraft 26.4
+  - Implement narration in the config screen
+  - Proper arrow key navigation in the config screen
+
 ## [1.16.6] - 2026-12-09
 
 ### Fixed
@@ -28,7 +37,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Daemonize the thread of the `InteractionManager` to prevent crashes when exiting the game (#292).
 
-[Unreleased]: https://github.com/Siphalor/mouse-wheelie/compare/1.16.6...HEAD
+[Unreleased]: https://github.com/Siphalor/mouse-wheelie/compare/1.16.7...HEAD
+[1.16.7]: https://github.com/Siphalor/mouse-wheelie/compare/1.16.6...1.16.7
 [1.16.6]: https://github.com/Siphalor/mouse-wheelie/compare/1.16.5...1.16.6
 [1.16.5]: https://github.com/Siphalor/mouse-wheelie/compare/1.16.4...1.16.5
 [1.16.4]: https://github.com/Siphalor/mouse-wheelie/compare/1.16.3...1.16.4
